@@ -1,13 +1,7 @@
-# Public repository: production files and the root README only.
+# Public release repository. Private source lives separately.
 /*
+!/dist/
+!/dist/**
+!/README.md
 !/.gitignore
 !/.gitattributes
-!/README.md
-!/dist/
-
-# Only the compiled website is public.
-/dist/*
-!/dist/index.html
-!/dist/style.css
-!/dist/app.js
-!/dist/password_generator.wasm
